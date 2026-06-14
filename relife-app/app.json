@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "ReLife",
+    "slug": "relife-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#232f3e"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "ReLife uses the camera to capture LiveProof photos of your item.",
+        "NSPhotoLibraryUsageDescription": "ReLife lets you pick proof photos from your gallery for the demo."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ReLife accesses your photos so you can attach proof images.",
+          "cameraPermission": "ReLife uses the camera to capture LiveProof photos."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "ReLife uses the camera to capture LiveProof photos."
+        }
+      ]
+    ]
+  }
+}

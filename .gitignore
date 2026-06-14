@@ -1,0 +1,31 @@
+# ---- Python ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Node / React Native ----
+node_modules/
+.expo/
+dist/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# ---- Secrets / environment ----
+.env
+.env.local
+.env.*.local
+# keep templates
+!.env.example
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
